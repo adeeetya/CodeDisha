@@ -1,0 +1,14 @@
+# === FRONTEND ===
+frontend/node_modules/
+frontend/dist/
+frontend/src/config.js
+
+# === BACKEND ===
+backend/__pycache__/
+backend/venv/
+backend/.env  
+
+# === GENERAL ===
+*.log
+.env          
+.DS_Store
